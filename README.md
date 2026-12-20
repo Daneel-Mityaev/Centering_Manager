@@ -19,7 +19,7 @@
 ## Сборка и запуск
 
 ### Готовая сборка (рекомендуется)
-1. Перейдите в раздел [Releases](https://github.com/Daneel-Mityaev/Centering_Manager) репозитория.
+1. Перейдите в раздел [Releases](https://github.com/Daneel-Mityaev/Centering_Manager/releases) репозитория.
 2. Скачайте исполняемый файл `Centering_Manager.exe` из последнего релиза и запустите его.
 
 ### Сборка из исходного кода
